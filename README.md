@@ -1,7 +1,5 @@
 # Memora
 
-> **Your AI can change. Your memory shouldn't.**
-
 Memora is a local-first, provider-independent long-term memory server for
 MCP-compatible AI agents. It stores persistent, structured memory in SQLite
 with strict scope-based permissions, provenance, version history, conflict
